@@ -1,26 +1,36 @@
 # MeLonKube
 
-## 프로젝트 소개
-ML개발자가 쿠버네티스에 대한 지식없이도 ML개발을 할 수 있도록 도와주는 플랫폼  
-하이퍼파라미터 튜닝과 ML모델을 배포하는 MLOps 플랫폼
-
-## 기술스택
+## 팀소개
 - Frontend
 - Backend
 - AI
-- 배포 및 리소스 관리
+- 배포 및 리소스 관리  
+  
+|역할|Frontend|Backend|AI|K8s|
+|:------:|:---:|:---:|:---:|:---:|
+|이름|김석희<br>[@seokiis](https://github.com/seokiis)<br>박보경<br>[@bokoo14](https://github.com/bokoo14)|이예림<br>[@yerim10044001](https://github.com/yerim10044001)<br>신시온<br>[@Sion99](https://github.com/Sion99)|박종민<br>[@jongminpark0101](https://github.com/jongminpark0101)|all|
 
 
-## 주요 기능 소개
-
-## 시스템 구성도
-
-## 시스템 성능 비교
-
-## 기대 효과 및 장점
-쿠버네티스를 사용하여 리소스 관리와 컨테이너 오케스트레이션 등의 장점으로 시간과 비용을 절감할 수 있다.
 
 
-## 기여자 정보
+## 회의록
+https://github.com/seokiis/KNU-Project1/tree/main/%ED%9A%8C%EC%9D%98%EB%A1%9D
 
+## 설계
+
+## 문제 및 해결
+
+## 참고 자료
+따배쿠  
+https://www.youtube.com/watch?v=lheclzO-G7k&list=PLApuRlvrZKohaBHvXAOhUD-RxD0uQ3z0c&index=4
+
+
+[따배클] AWS (Amazon Web Service) EKS를 이용하여 Kubernetes를 구축해보자! - 1  
+https://www.youtube.com/watch?v=aU9G1p85c-k&list=PLApuRlvrZKoielYfY9_7gqS7oB4MTMI9G
+
+amazom eks로 간단한 웹 애플리케이션  
+https://www.youtube.com/watch?v=kb6s0Tmp2CA&t=20s
+
+kubeflow  
+https://www.kubeflow.org/docs/started/installing-kubeflow/
 
