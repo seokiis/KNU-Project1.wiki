@@ -18,8 +18,12 @@ https://github.com/seokiis/KNU-Project1/tree/main/%ED%9A%8C%EC%9D%98%EB%A1%9D
 
 ## 설계
 
-## 문제 및 해결
-
+## 문제해결
+|해결여부|작성자|문제|링크|
+|------|---|---|---|
+|테스트1|테스트2|테스트3||
+|테스트1|테스트2|테스트3||
+|테스트1|테스트2|테스트3||
 ## 참고 자료
 따배쿠  
 https://www.youtube.com/watch?v=lheclzO-G7k&list=PLApuRlvrZKohaBHvXAOhUD-RxD0uQ3z0c&index=4
