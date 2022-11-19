@@ -8,7 +8,7 @@
 
 # 💻 회의록
 [회의록 목록 바로가기](https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D)
-<br>
+<br><br>
 
 # 🛠️ 설계
 <img width="400" height="250" alt="스크린샷 2022-11-17 오후 4 07 11" src="https://user-images.githubusercontent.com/97583162/202379691-348f9313-3f14-43ef-8a90-d654ae89a798.png">
