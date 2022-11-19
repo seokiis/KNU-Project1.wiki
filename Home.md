@@ -3,7 +3,7 @@
   
 |역할|**Frontend**|**Backend**|**ML**|
 |:------:|:---:|:---:|:---:|
-|**이름**|[김석희 @seokiis](https://github.com/seokiis)<br>[박보경 @bokoo14](https://github.com/bokoo14)|[이예림 @yerim10044001](https://github.com/yerim10044001)<br>[신시온 @sion99](https://github.com/sion99)|[박종민 @jongminpark0101](https://github.com/jongminpark0101)|
+|**이름**|[김석희 @seokiis](https://github.com/seokiis)<br>[박보경 @bokoo](https://github.com/bokoo14)|[이예림 @yerim](https://github.com/yerim10044001)<br>[신시온 @sion](https://github.com/sion99)|[박종민 @jongmin](https://github.com/jongminpark0101)|
 
 
 # 💻 회의록
