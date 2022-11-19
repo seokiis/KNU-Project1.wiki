@@ -4,10 +4,11 @@
 |역할|**Frontend**|**Backend**|**ML**|
 |:------:|:---:|:---:|:---:|
 |**이름**|[김석희 @seokiis](https://github.com/seokiis)<br>[박보경 @bokoo](https://github.com/bokoo14)|[이예림 @yerim](https://github.com/yerim10044001)<br>[신시온 @sion](https://github.com/sion99)|[박종민 @jongmin](https://github.com/jongminpark0101)|
-
+<br>
 
 # 💻 회의록
 [회의록 목록 바로가기](https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D)
+<br>
 
 # 🛠️ 설계
 <img width="400" height="250" alt="스크린샷 2022-11-17 오후 4 07 11" src="https://user-images.githubusercontent.com/97583162/202379691-348f9313-3f14-43ef-8a90-d654ae89a798.png">
@@ -15,6 +16,7 @@
 <img width="400" height="250" alt="스크린샷 2022-11-17 오후 4 07 49" src="https://user-images.githubusercontent.com/97583162/202379706-a8757f6d-abfc-4c02-803b-f50dc1658cb5.png">
 
 <img width="400" height="250" alt="스크린샷 2022-11-17 오후 4 08 33" src="https://user-images.githubusercontent.com/97583162/202379720-9d584121-cbb1-4e5c-903b-e031fa36687e.png">
+<br>
 
 ## 문제해결
 |해결여부|작성자|문제|링크|
