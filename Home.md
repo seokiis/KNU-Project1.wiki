@@ -1,24 +1,15 @@
-# MeLonKube
 
-## 팀소개
-- Frontend
-- Backend
-- AI
-- 배포 및 리소스 관리  
-***
-
+# 👩‍💻 Team MeLonKube
   
-|역할|Frontend|Backend|AI|K8s|
-|:------:|:---:|:---:|:---:|:---:|
-|이름|김석희<br>[@seokiis](https://github.com/seokiis)<br>박보경<br>[@bokoo14](https://github.com/bokoo14)|이예림<br>[@yerim10044001](https://github.com/yerim10044001)<br>신시온<br>[@Sion99](https://github.com/Sion99)|박종민<br>[@jongminpark0101](https://github.com/jongminpark0101)|all|
+|역할|**Frontend**|**Backend**|**ML**|
+|:------:|:---:|:---:|:---:|
+|**이름**|[김석희 @seokiis](https://github.com/seokiis)<br>[박보경 @bokoo14](https://github.com/bokoo14)|[이예림 @yerim10044001](https://github.com/yerim10044001)<br>[신시온 @sion99](https://github.com/sion99)|[박종민 @jongminpark0101](https://github.com/jongminpark0101)|
 
 
+# 💻 회의록
+[회의록 목록 바로가기](https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D)
 
-
-## 회의록
-https://github.com/seokiis/KNU-Project1/tree/main/%ED%9A%8C%EC%9D%98%EB%A1%9D
-
-## 설계
+# 설계
 <img width="400" height="250" alt="스크린샷 2022-11-17 오후 4 07 11" src="https://user-images.githubusercontent.com/97583162/202379691-348f9313-3f14-43ef-8a90-d654ae89a798.png">
 
 <img width="400" height="250" alt="스크린샷 2022-11-17 오후 4 07 49" src="https://user-images.githubusercontent.com/97583162/202379706-a8757f6d-abfc-4c02-803b-f50dc1658cb5.png">
