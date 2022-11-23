@@ -10,6 +10,7 @@
     <li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-10-6-%EB%AA%A9-13001430">  221006 </li>
     <li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-10-13-%EB%AA%A9-14001700">  221013 </li>
     <li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-10-31-%EC%9B%94-15001550">  221031 </li>
+    <li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-11-01-%ED%99%94-20002130">  221101 </li>
     <li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-11-09-%EC%88%98-15001630">  221109 </li>
     <li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-11-10-%EB%AA%A9-14001630">  221110 </li>
     <li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-11-16-%EC%88%98-14002030">  221116 </li>
