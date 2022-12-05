@@ -19,4 +19,5 @@
  <li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-11-28-%EC%9B%94-21002400">  221128   </li>
 <li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-11-30-%EC%9B%94-15001800">  221130   </li>
 <li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-12-01-%EC%9B%94-14001700">  221201   </li>
-  </ul>
+<li><a href="https://github.com/seokiis/KNU-Project1/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%AA%A9%EB%A1%9D#2022-12-05-%EC%9B%94-13001630">  221205   </li>  
+</ul>
